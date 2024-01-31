@@ -57,8 +57,9 @@ bp.contourf(...) # following operational function will set ax to pymeiliAxes as 
 bp.setax(pymeiliAxesContainer) # assign operational axes from pymeiliAxes to pymeiliAxesContainer
 bp.colorbar(...) # add colorbar on pymeiliAxesContainer
 ```
-There are obvious syntax differences between Cartopy and Basemap, not only the operational functions' names, also the operational object (axes). You should note that in Basemap, `bp.colorbar()` cannot be assigned on the pymeiliAxes by default. Putting the colorbar object on the outer container `pymeiliAxesContainer` instead of the inner map `pymeiliAxes` is necessary. By the way other operational functions should still put on the inner map (as previous CartopyAxes). If you want to reset the axes into `pymeiliAxes`, use `bp.setax()` as well.
+There are obvious syntax differences between Cartopy and Basemap, not only the operational functions' names, also the operational object (axes). You should note that in Basemap, `bp.colorbar()` cannot be assigned on the pymeiliAxes by default. Putting the colorbar object on the outer container `pymeiliAxesContainer` instead of the inner map `pymeiliAxes` is necessary. By the way other operational functions should still put on the inner map (as previous CartopyAxes). If you want to reset the axes into `pymeiliAxes` again after putting colorbar, use `bp.setax()` as well.
 
+That's all!
 
 
 
