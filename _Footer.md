@@ -57,7 +57,22 @@ bp.contourf(...) # following operational function will set ax to pymeiliAxes as 
 bp.setax(pymeiliAxesContainer) # assign operational axes from pymeiliAxes to pymeiliAxesContainer
 bp.colorbar(...) # add colorbar on pymeiliAxesContainer
 ```
-There are obvious syntax differences between Cartopy and Basemap, not only the operational functions' names, also the operational object (axes). You should note that in Basemap, `bp.colorbar()` cannot be assigned on the pymeiliAxes by default. Putting the colorbar object on the outer container `pymeiliAxesContainer` instead of the inner map `pymeiliAxes` is necessary. By the way, other operational functions should still put on the inner map (as previous CartopyAxes). If you want to reset the axes into `pymeiliAxes` again after putting colorbar, use `bp.setax()` as well.
+There are obvious syntax differences between Cartopy and Basemap, not only the operational functions' names, also the operational object (axes). You should note that in Basemap, `bp.colorbar()` cannot be assigned on the pymeiliAxes by default. Putting the colorbar object on the outer container `pymeiliAxesContainer` instead of the inner map `pymeiliAxes` is necessary. Other operational functions should still be put on the inner map (as previous CartopyAxes). If you want to reset the axes into `pymeiliAxes` again after putting the colorbar, use `bp.setax()` as well.
+
+## Windrose Axes
+Since version.1.0.2, pymeili has supported the simple Windrose functionality, in which 'simple' means that WindroseAxes can only in the form of single plot currently, namely the WindroseAxes should be create in `WindroseAxes.from_ax()` way. To initialize WindroseAxes, for example
+```python
+# WINDROSE
+from windrose import WindroseAxes
+from matplotlib import pyplot as plt
+import beautifyplot as bp
+
+windroseAxes= WindroseAxes.from_ax()
+pymeiliAxes = bp.initplot(ax=windroseAxes, ...)
+
+...
+```
+After initializing, the following windrose function should be operated on the pymeiliAxes.
 
 That's all!
 
