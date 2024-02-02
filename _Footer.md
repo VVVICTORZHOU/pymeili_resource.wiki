@@ -59,7 +59,7 @@ bp.colorbar(...) # add colorbar on pymeiliAxesContainer
 ```
 There are obvious syntax differences between Cartopy and Basemap, not only the operational functions' names, also the operational object (axes). You should note that in Basemap, `bp.colorbar()` cannot be assigned on the pymeiliAxes by default. Putting the colorbar object on the outer container `pymeiliAxesContainer` instead of the inner map `pymeiliAxes` is necessary. Other operational functions should still be put on the inner map (as previous CartopyAxes). If you want to reset the axes into `pymeiliAxes` again after putting the colorbar, use `bp.setax()` as well.
 
-## Windrose Axes
+### Windrose Axes
 Since version.1.0.2, pymeili has supported the simple Windrose functionality, in which 'simple' means that WindroseAxes can only in the form of single plot currently, namely the WindroseAxes should be create in `WindroseAxes.from_ax()` way. To initialize WindroseAxes, for example
 ```python
 # WINDROSE
