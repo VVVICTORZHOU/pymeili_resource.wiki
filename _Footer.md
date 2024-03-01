@@ -19,6 +19,8 @@ bp.plot(ax=pymeiliAxes, ...) # operational function on pymeiliAxes, 'ax' argumen
 ```
 To create matplotlibAxes, **both** `plt.subplot()` or `bp.subplot()` are available. Note that the following operational functions (such as `bp.plot()`) after `pymeiliAxes = bp.initplot()` will use the last assign (such as `pymeiliAxes`) by default. You can assign ax manually by giving ax argument, or using the `bp.setax(...)` before operational functions.
 
+One another way to create matplotlibAxes is using `fig = plt.figure(figsize=(10, 10))` at first, then `fig.add_subplot(121)` for instance, to assign subplot on the `fig` canvas. In this case, `figsize=(10, 10)` will directly configure the sizes of the canvas, you can alter the ratio to change the size of the inside subplots.
+
 ### Cartopy Axes
 Cartopy is a Python package to produce plots including map background, and multiple projection ways are supported. Fortunately, CartopyAxes has a similar creating way to matplotlibAxes, the only different is to assign the specific projection mode.
 ```python
