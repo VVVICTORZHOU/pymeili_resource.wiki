@@ -21,7 +21,7 @@ assert ZT.shape == X.shape == Y.shape
 fig = plt.figure(figsize=(10, 10))
 bp.initplot(fig.add_subplot(111), theme='l', figsize=(10, 10))
 ```
-The details of how to create or initialize a `pyemiliAxes` can be refered to the other [wiki page](https://github.com/VVVICTORZHOU/pymeili_resource/wiki/Basic-Instruction#concept-of-pymeiliaxes-how-to-initialize-plot); we will not introduce those  instructions here.
+The details of how to create or initialize a `pyemiliAxes` can be refered to the other [wiki page](https://github.com/VVVICTORZHOU/pymeili_resource/wiki/INITIAL-PLOTS); we will not introduce those  instructions here.
 Next step, add the contourf command with the assigned cmap index such as `15`
 ```python
 bp.contourf(X, Y, ZT, cmap='15', levels=500, extend='both')
