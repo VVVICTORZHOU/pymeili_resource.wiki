@@ -32,6 +32,7 @@ To inspect the index of cmap used in `bp.contourf(cmap='...')`, please check out
 
 <a href="url"><img src="https://github.com/VVVICTORZHOU/pymeili_resource/blob/main/img/cmaplist_demo_v1.0.7.png" align="center" height="720" width="720" ></a>
 
+By the way, the default cmaps of matplotlib are supported as well, please visit [colormaps info of matplotlib](https://matplotlib.org/stable/users/explain/colors/colormaps.html) for more informations.
 You can also assign your own customized colormaps in a pretty easy way. For example, to create a grey colormaps from exactly black to white like this
 ```python
 colorcodes = ['#000000', '#FFFFFF']
@@ -40,4 +41,9 @@ You don't have to use the traditional annoying method such as `from matplotlib.c
 ```python
 bp.contourf(X, Y, ZT, cmap=colorcodes, levels=500, extend='both')
 ```
-Done!!! Very simple right? Those ways can also be used in `bp.contourf(colors=...)` in the case of specific levels.
+Done!!! Very simple right? Those ways can also be used in `bp.contourf(colors=...)` in the case of specific levels. 
+If here comes the error report like
+```bash
+ValueError: '19' is not a valid value for cmap; supported values are ...
+```
+You should check out that whether the cmap index are available in your settings.
