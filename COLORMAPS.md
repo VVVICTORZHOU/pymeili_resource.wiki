@@ -21,11 +21,15 @@ assert ZT.shape == X.shape == Y.shape
 fig = plt.figure(figsize=(10, 10))
 bp.initplot(fig.add_subplot(111), theme='l', figsize=(10, 10))
 ```
+The details of how to create or initialize a `pyemiliAxes` can be refered to the other [wiki page](https://github.com/VVVICTORZHOU/pymeili_resource/wiki/Basic-Instruction#concept-of-pymeiliaxes-how-to-initialize-plot).
 Next step, add the contourf command with the assigned cmap index such as `15`
 ```python
 bp.contourf(X, Y, ZT, cmap='15', levels=500, extend='both')
 ```
+Of course, the following `bp.colorbar()` is enabled to be added if you want to have an intuitive reference of the colormap.
 
+
+To inspect the index of cmap used in `bp.contourf(cmap='...')`, please check out the image below. Note that the latest version of pymeili is required when using those default cmaps.
 
 <a href="url"><img src="https://github.com/VVVICTORZHOU/pymeili_resource/blob/main/img/cmaplist_demo_v1.0.7.png" align="center" height="720" width="720" ></a>
 
