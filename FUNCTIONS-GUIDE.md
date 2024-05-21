@@ -11,9 +11,9 @@ No argument required.
 
 ***
 
-### `inspect_resource()`
+### `bp.inspect_resource()`
 
-_function `inspect_resource()`_
+_function `bp.inspect_resource()`_
 
 Inspect the folder path of pymeili's resources on your devices. Note that he result will be printed on the terminal, it might be muted if the setting of `Mute()` is turned on.
 
