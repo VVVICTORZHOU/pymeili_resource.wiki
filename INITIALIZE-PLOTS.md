@@ -76,7 +76,7 @@ pymeiliAxes = bp.initplot(ax=windroseAxes, ...)
 ```
 After initializing, the following windrose function should be operated on the pymeiliAxes.
 
-That's all!
+That's all! The further details of `bp.initplot()` can be found at [FUNCTIONS-GUIDE](https://github.com/VVVICTORZHOU/pymeili_resource/wiki/FUNCTIONS-GUIDE#bpinitplot).
 
 
 
