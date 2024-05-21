@@ -51,7 +51,7 @@ One return:
 
 ### `bp.initplot()`
 
-➡️ _function **`initplot(ax, figsize, theme, background)`**_
+➡️ _function **`bp.initplot(ax, figsize, theme, background)`**_
 
 To initialize the plot, by changing matplotlibAxes to pymeiliAxes, the details can refer to the wiki page [INITIALIZE-PLOTS](https://github.com/VVVICTORZHOU/pymeili_resource/wiki/INITIALIZE-PLOTS). In addition, some basic attributions of the axes can be altered in this function.
 
@@ -83,4 +83,18 @@ One return:
 
 ***
 
+### `bp.subplot()`
 
+➡️ _function **`bp.subplot(*args, **kwargs)`**_
+
+Same functionality of the `plt.subplot(*args, **kwargs)` in matplotlib.
+
+Arguments: 
+> *args: please refer to the related documents [documents of matplotlib](https://matplotlib.org/stable/api/matplotlib_configuration_api.html#).
+
+> **kwargs: please refer to the related documents [documents of matplotlib](https://matplotlib.org/stable/api/matplotlib_configuration_api.html#).
+
+One return:
+> ax: axes; the return of `plt.subplot()`.
+
+***
