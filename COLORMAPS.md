@@ -30,7 +30,7 @@ Of course, the following `bp.colorbar()` is enabled to be added if you want to h
 
 To inspect the index of cmap used in `bp.contourf(cmap='...')`, please check out the image below. Note that the latest version of pymeili is required when using those default cmaps.
 
-<a href="url"><img src="https://github.com/VVVICTORZHOU/pymeili_resource/blob/main/img/cmaplist_demo_v1.0.13.png" align="center" height="720" width="770" ></a>
+<a href="url"><img src="https://github.com/VVVICTORZHOU/pymeili_resource/blob/main/img/cmaplist_demo_v1.0.13.png" align="center" height="720" width="800" ></a>
 
 By the way, the default cmaps of matplotlib are supported as well, please visit [colormaps info of matplotlib](https://matplotlib.org/stable/users/explain/colors/colormaps.html) for more informations.
 You can also assign your own customized colormaps in a pretty easy way. For example, to create a grey colormaps from exactly black to white like this
